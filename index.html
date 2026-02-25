@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="loader"></div>
+
+<div class="container">
+
+    <header class="header">
+        My Portfolio
+    </header>
+
+    <nav class="sidebar">
+        <ul class="nav-list">
+            <li><a href="#summary">Summary</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <a href="resume.pdf" class="resume-btn" download>Download Resume</a>
+    </nav>
+
+    <main class="content">
+
+        <section id="summary">
+            <h2>Summary</h2>
+            <p>I'm am a cybersecurity student</p>
+        </section>
+
+        <section id="education">
+            <h2>Education</h2>
+            <table>
+                <tr>
+                    <th>University</th>
+                    <th>Major</th>
+                    <th>Years</th>
+                </tr>
+                <tr>
+                    <td>Northern Arizona University</td>
+                    <td>Cybersecurity (CYB)</td>
+                    <td>2025 – 2029</td>
+                </tr>
+            </table>
+        </section>
+
+        <section id="experience">
+            <h2>Projects</h2>
+            <p>Example project work displayed below:</p>
+
+            <div class="projects">
+    <div>
+        <h3>Cybersecurity Lab</h3>
+        <p>Network vulnerability scanning and analysis.</p>
+    </div>
+
+    <div>
+        <h3>Portfolio Website</h3>
+        <p>Responsive website built using Flexbox and Grid.</p>
+    </div>
+
+    <div>
+        <h3>C++ Programs</h3>
+        <p>Binary conversion and algorithm projects.</p>
+    </div>
+</div>
+        </section>
+
+        <section id="skills">
+            <h2>Skills</h2>
+            <div class="skills-container">
+                <div class="skill">HTML</div>
+                <div class="skill">CSS</div>
+                <div class="skill">C++</div>
+                <div class="skill">Cybersecurity</div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer" id="contact">
+        <p>Email: Cortezzjeziah@gmail.com</p>
+        <p>
+            LinkedIn:
+            <a href="https://www.linkedin.com/in/jeziah-cortez-280a15385" target="_blank" rel="noopener noreferrer">
+
+                Jeziah Cortez LinkedIn
+            </a>
+        </p>
+    </footer>
+
+</div>
+
+<script>
+window.addEventListener("load", function() {
+    document.querySelector(".loader").style.display = "none";
+});
+</script>
+
+</body>
+</html>
